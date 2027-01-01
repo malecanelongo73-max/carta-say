@@ -78,8 +78,8 @@ async function repetir() {
   const s = saltable(); try { if (M) { M.libre = false; M.detener(); M.plaza.meta = 0; M.figura.brinco = 0; M.sobre.ponSello(1); M.sobre.ponSolapa(1); mirarArriba(); await s.paso(M.encuadre('cielo', M.modo === 'cielo' ? 0 : 1.2)); await s.paso(espera(350)) } await celebracion(s) } catch (e) { if (e !== SALTO) throw e } s.fin(); await flores()
 }
 
-// si la hoja no cabe completa, el borde se desvanece para avisar que sigue
-const sigue = () => hoja.classList.toggle('sigue', hoja.scrollHeight - hoja.scrollTop - hoja.clientHeight > 14)
+// si falta texto por leer, el borde se desvanece para avisar que sigue; con la firma a la vista ya no
+const sigue = () => { const f = hoja.querySelector('.firma'); hoja.classList.toggle('sigue', !!f && f.getBoundingClientRect().bottom - hoja.getBoundingClientRect().bottom > 8) }
 hoja.addEventListener('scroll', sigue, { passive: true }); new ResizeObserver(sigue).observe(hoja)
 
 // ---------- botones y teclas
