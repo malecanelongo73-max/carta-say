@@ -34,7 +34,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 #pasillo button, #palanca { pointer-events: auto }
 #ir { position: absolute; right: calc(14px + var(--s-de)); bottom: calc(22px + var(--s-ab)) }
 #cerca { position: absolute; inset: auto 0 calc(24px + var(--s-ab)); display: flex; flex-direction: column; align-items: center; gap: 6px; pointer-events: none }
-#pista { position: absolute; inset: auto 20px calc(128px + var(--s-ab)); margin: 0; text-align: center; font-size: 17px; text-shadow: 0 1px 6px #1a070b, 0 0 2px #1a070b }
+#pista { position: absolute; inset: auto 20px calc(128px + var(--s-ab)); margin: 0; text-align: center; font-size: 17px; text-shadow: 0 1px 6px #1a070b, 0 0 2px #1a070b, 0 0 4px #1a070b, 0 0 10px #1a070bd0 }
 #palanca { position: absolute; left: calc(20px + var(--s-iz)); bottom: calc(24px + var(--s-ab)); width: 92px; height: 92px; border: 1px solid #f6ebd673; border-radius: 50%; background: #2a15101f; touch-action: none; display: grid; place-items: center }
 #palanca i { width: 36px; height: 36px; border-radius: 50%; background: #f6ebd68c; box-shadow: 0 1px 6px #1a070b66 }
 .tactil { display: none }
